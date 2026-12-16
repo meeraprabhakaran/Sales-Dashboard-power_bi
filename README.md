@@ -28,6 +28,7 @@ The primary objective is to transform raw sales data into actionable insights th
 📂 Dashboard Structure
 
 1. Sales Overview
+
 ![Sales Overview](./01_Sales%20Overview.png)
 
 Provides a high-level summary of overall business performance.
@@ -56,7 +57,9 @@ Key Insights:
 - The overall profit margin was 4.41%.
 
 2. Product Analysis
-   
+
+![Product Analysis](./02_Product%20Analysis.png)
+
 Key Metrics:
 
 - Total Products: 15
@@ -82,6 +85,8 @@ Key Insights:
 
 3. Regional Analysis
 
+![Regional Analysis](./03_Regional%20Analysis.png)
+
 Evaluates sales performance across different cities and geographical locations.
 
 Key Metrics:
@@ -105,6 +110,8 @@ Key Insights:
 - Geographical analysis helps identify important sales regions.
 
 4. Customer Analysis
+
+![Customer Analysis](./04_Customer%20Analysis.png)
 
 Focuses on customer contributions and profitability.
 
