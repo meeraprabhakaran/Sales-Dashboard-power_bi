@@ -161,11 +161,11 @@ Data preparation activities should be documented based on the actual steps perfo
 
 ⚠️ Dataset Limitations
 
--The dashboard is based on an external sales dataset.
--The dataset contains multiple currencies, including NZD, USD, AUD, EUR, and GBP.
--No common-currency conversion has been established.
--Financial totals across different currencies should therefore not be interpreted as consolidated monetary values.
--Insights are limited to the information available in the dataset.
+- The dashboard is based on an external sales dataset.
+- The dataset contains multiple currencies, including NZD, USD, AUD, EUR, and GBP.
+- No common-currency conversion has been established.
+- Financial totals across different currencies should therefore not be interpreted as consolidated monetary values.
+- Insights are limited to the information available in the dataset.
 
 Project Deliverables
 
