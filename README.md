@@ -2,22 +2,21 @@
 
 📌 Project Overview
 
-The Sales Data Analysis Dashboard is an interactive business intelligence project developed using Microsoft Power BI to analyze sales performance across products, regions, customers, and sales channels.
-The project transforms raw sales data into meaningful business insights through interactive visualizations and key performance indicators (KPIs). It helps understand revenue trends, product profitability, regional performance, customer contributions, and sales distribution.
-The primary objective is to support data-driven business decisions by identifying sales patterns, high-performing products, profitable customers, and opportunities for improvement.
+This project presents an interactive Sales Performance Analysis Dashboard developed using Microsoft Power BI. The dashboard analyzes sales data to evaluate business performance across products, geographical regions, customers, and sales channels.
 
-🎯 Project Objectives
+The primary objective is to transform raw sales data into actionable insights through data visualization, KPI monitoring, and business performance analysis.
 
-- Analyze overall sales and profit performance.
-- Identify monthly sales trends and seasonal patterns.
-- Evaluate product-wise sales and profitability.
-- Compare sales performance across different cities and regions.
-- Analyze sales distribution across multiple currencies.
-- Identify top-performing customers.
-- Understand the contribution of different sales channels.
-- Present actionable business insights through an interactive dashboard.
+🎯 Business Objectives
 
-🛠️ Tools & Technologies
+-Evaluate overall sales and profitability performance.
+-Identify monthly and yearly sales trends.
+-Analyze product-level sales and profitability.
+-Compare sales performance across geographical locations.
+-Evaluate customer contributions to overall sales.
+-Examine sales distribution across different channels.
+-Develop an interactive reporting solution to support business decision-making.
+
+🛠️ Technology Stack
 
 | Tool | Purpose |
 |---|---|
@@ -135,15 +134,17 @@ Key Insights:
 - Customer Performance: Medline was the top customer based on revenue contribution.
 - Currency Distribution: NZD accounted for the largest share of reported sales by currency.
 
-💡 Business Value
+Data Preparation and Transformation
 
-- This dashboard helps businesses:
- -Monitor overall sales and profitability.
-- Identify products contributing the most revenue and profit.
-- Understand geographical sales performance.
-- Recognize high-value customers.
-- Evaluate sales channel contributions.
-- Make informed business decisions using visual insights.
+The project uses Power Query and Power BI data modelling capabilities for data preparation and reporting.
+
+Data preparation activities should be documented based on the actual steps performed, including:
+
+-Data type validation
+-Missing value assessment
+-Duplicate record assessment
+-Date field preparation
+-Data consistency checks
 
 📊 Skills Demonstrated
 
@@ -158,20 +159,26 @@ Key Insights:
 - Product Profitability Analysis
 - Interactive Dashboard Development
 
-⚠️ Data & Interpretation Notes
+⚠️ Dataset Limitations
 
-- The dashboard was developed using a sales dataset obtained from an external data source.
-- The analysis reflects the records available in the selected dataset.
-- The dataset contains multiple currency codes. Therefore, aggregate financial figures should be interpreted carefully unless currency values have been converted into a common reporting currency.
-- The findings represent patterns within the available dataset and should not automatically be treated as actual business performance.
+-The dashboard is based on an external sales dataset.
+-The dataset contains multiple currencies, including NZD, USD, AUD, EUR, and GBP.
+-No common-currency conversion has been established.
+-Financial totals across different currencies should therefore not be interpreted as consolidated monetary values.
+-Insights are limited to the information available in the dataset.
+
+Project Deliverables
+
+-Interactive Power BI dashboard (.pbix)
+-Four analytical dashboard pages
+-Sales performance visualizations
+-Business insights and performance reporting
 
 👩‍💻 Author
 
 Meera Prabhakaran
 
-- Aspiring Data Analyst | Power BI | Excel | SQL | Python
-- Interested in transforming raw data into meaningful insights and developing interactive business intelligence solutions.
+- Aspiring Data Analyst 
+-Technical Interests: Power BI | Excel | SQL | Python
 
-⭐ If you find this project useful, feel free to explore the repository and share your feedback.
-
-This project was developed as part of my Data Analytics portfolio to demonstrate practical skills in data analysis and business intelligence using Power BI.
+⭐Developed as a portfolio project to demonstrate practical application of data analytics, business intelligence, and data visualization techniques.
