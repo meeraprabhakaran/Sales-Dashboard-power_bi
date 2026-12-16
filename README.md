@@ -33,8 +33,8 @@ Provides a high-level summary of overall business performance.
 
  Key KPIs:
 
-- Total Sales: $154.57M*
-- Total Profit: $6.81M*
+- Total Sales: 154.57M (Reported Amount)
+- Total Profit: 6.81M (Reported Amount)
 - Profit Margin: 4.41%
 - Total Quantity Sold: 68K (approximately)
 - Total Orders: 7,991
