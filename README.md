@@ -29,8 +29,6 @@ The primary objective is to transform raw sales data into actionable insights th
 
 1. Sales Overview
 
-![Sales Overview](./01_Sales%20Overview.png)
-
 Provides a high-level summary of overall business performance.
 
  Key KPIs:
@@ -56,10 +54,10 @@ Key Insights:
 - March recorded the highest monthly sales at 14.40M.
 - The overall profit margin was 4.41%.
 
+![Sales Overview](./01_Sales%20Overview.png)
+
 2. Product Analysis
-
-![Product Analysis](./02_Product%20Analysis.png)
-
+   
 Key Metrics:
 
 - Total Products: 15
@@ -83,9 +81,9 @@ Key Insights:
 - Product 1 generated the second-highest revenue at approximately 25.49M.
 - Product-level analysis helps identify high-performing and low-performing products.
 
-3. Regional Analysis
+![Product Analysis](./02_Product%20Analysis.png)
 
-![Regional Analysis](./03_Regional%20Analysis.png)
+3. Regional Analysis
 
 Evaluates sales performance across different cities and geographical locations.
 
@@ -109,9 +107,9 @@ Key Insights:
 - NZD accounted for the largest currency share at 37.62%.
 - Geographical analysis helps identify important sales regions.
 
-4. Customer Analysis
+![Regional Analysis](./03_Regional%20Analysis.png)
 
-![Customer Analysis](./04_Customer%20Analysis.png)
+4. Customer Analysis
 
 Focuses on customer contributions and profitability.
 
@@ -132,6 +130,8 @@ Key Insights:
 - Medline was the highest-revenue customer, generating approximately 4.1M.
 - Pure Group followed with approximately 3.8M.
 - Customer profitability analysis helps understand customer contribution to overall business performance.
+
+![Customer Analysis](./04_Customer%20Analysis.png)
 
 📈 Key Business Insights
 
