@@ -28,6 +28,7 @@ The primary objective is to transform raw sales data into actionable insights th
 📂 Dashboard Structure
 
 1. Sales Overview
+![Sales Overview](./01_Sales%20Overview.png)
 
 Provides a high-level summary of overall business performance.
 
